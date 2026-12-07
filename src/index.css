@@ -196,9 +196,6 @@
     margin-bottom: 0 !important;
   }
 
-  /* Keep every page inside the same centered content frame. Sections use
-     their own max-w-* utility class so the layout stays consistent across
-     screen sizes without stretching edge-to-edge on wide displays. */
   main > div > section {
     min-width: 0;
   }
@@ -213,6 +210,12 @@
   iframe {
     max-width: 100%;
   }
+}
+
+main section {
+  max-width: none;
+  margin-inline: 0;
+  padding-inline: 40px;
 }
 
 ::-webkit-scrollbar {

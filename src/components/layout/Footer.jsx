@@ -19,8 +19,8 @@ export function Footer({ logoSrc, showDisciplines = false }) {
   };
 
   return (
-    <footer className="mt-space-xl bg-[#1F1F1F] text-inverse-on-surface px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl relative overflow-hidden">
-      <div className="max-w-7xl mx-auto">
+    <footer className="mt-space-xl bg-[#1F1F1F] text-inverse-on-surface px-10 py-space-xl relative overflow-hidden">
+      <div className="w-full">
         <div className="h-0.5 w-full bg-gradient-to-r from-transparent via-[#E5C062] to-transparent opacity-60 mb-space-lg" />
         <div className={`flex flex-col gap-space-lg ${showDisciplines ? 'md:grid md:grid-cols-2 lg:grid-cols-4 md:gap-gutter' : 'md:grid md:grid-cols-3 md:gap-gutter'}`}>
           <div className="flex items-start gap-space-xs self-start">

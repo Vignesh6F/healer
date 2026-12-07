@@ -27,7 +27,7 @@ export function Header({ variant, title, logoSrc, onOpenDrawer, onBookClick }) {
 
   return (
     <header className={`fixed top-0 inset-x-0 z-50 ${variant === 'home' ? 'bg-surface/80' : 'bg-surface/85'} backdrop-blur-xl pt-safe shadow-[0_1px_0_0_rgba(229,192,98,0.25)]`}>
-      <div className="h-16 px-margin md:px-margin-tablet lg:px-margin-desktop max-w-7xl mx-auto flex items-center justify-between gap-4">
+      <div className="h-16 w-full px-10 flex items-center justify-between gap-4">
         <div className="flex items-center gap-space-sm">
           {variant === 'home' ? (
             <button aria-label="Open Menu" className="w-11 h-11 flex md:hidden items-center justify-center text-on-surface hover:text-primary transition-colors focus:outline-none cursor-pointer" onClick={onOpenDrawer} type="button">
