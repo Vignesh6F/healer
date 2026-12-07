@@ -1,6 +1,6 @@
 ﻿export const HOME_IMAGES = {
-    heroPavilion: 'https://lh3.googleusercontent.com/aida-public/AB6AXuATjl-Q463BpxudImayriz-Iykul4NYh9Djt_TRHUR1WRBnG6BJg1Fkxp4dlHiY4BpS7yJSmbcLSOd6NayHgQ5P6jByxxO4V673F_mBUC-lL65vOZg4YuNVlLIn_gtho08-YR0vlnhEUugq9-yK83NAAqCtkm-nU9QcE5Fi3_lwSBIZ44Ng0XtdDEQQL-HdtBp9J7TUehSluVp0B7HsvegjrJ17vqIF4Itc2JyfFStJ',
-    apothecary: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCPLoPe0yGyMGAtgIB0X6Y0q2xhSlqe8ggoVXxr-VUfDaDefunQEkvM2pBCS2K3shdJzWt8RudgBQUOKoOaki3RRcknql78P40u79ZIFKdPEdzYebk36Zmcnx-S6p0bNWEu8A58EkgMqaGNH_Usros4QSTjW2PQB0UKVL91eGRus8UnsgM6Ry1GTELUWS63A4VskIdaE69QAc2BqQeob0BmEA5ckeMBN5Ck-O13ZaGq',
+    heroPavilion: 'https://lh3.googleusercontent.com/aida-public/AB6AXuATjl-Q463BpxudImayriz-Iykul4NYh9Djt_TRHUR1WRBnG6BJg1Fkxp4dlHiY4BpS7yJSmbcLSOd6NayHgQ5P6jByxxO4V673F_mBUC-lL65vOZg4YuNVlLIn_gtho08-YR0vlnhEUugq9-yK83NAAqCtkm-nU9QcE5Fi3_lwSBIZ44Ng0XtdDEQQL-HdtBp9J7TUehSluVp0B7HsvegjrJ17vqIF4Itc2JyfFStJ=w1600',
+    apothecary: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCPLoPe0yGyMGAtgIB0X6Y0q2xhSlqe8ggoVXxr-VUfDaDefunQEkvM2pBCS2K3shdJzWt8RudgBQUOKoOaki3RRcknql78P40u79ZIFKdPEdzYebk36Zmcnx-S6p0bNWEu8A58EkgMqaGNH_Usros4QSTjW2PQB0UKVL91eGRus8UnsgM6Ry1GTELUWS63A4VskIdaE69QAc2BqQeob0BmEA5ckeMBN5Ck-O13ZaGq=w1600',
 };
 export const HOME_STATS = [
     { value: '15+', label: 'Clinical Years' },

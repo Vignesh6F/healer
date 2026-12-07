@@ -20,7 +20,7 @@ export function WellnessServicePage({ serviceKey }) {
           <div className="flex flex-col gap-space-md relative">
             <Breadcrumbs currentPage={service.title} separatorType="slash" />
             <div className="rounded-2xl overflow-hidden bg-[#2f352b] text-white p-space-lg md:p-10 min-h-80 md:min-h-[26rem] flex flex-col justify-end relative shadow-lg">
-              <img src={service.heroImage} alt={service.heroAlt} className="absolute inset-0 w-full h-full object-cover" />
+              <img src={service.heroImage} alt={service.heroAlt} className="absolute inset-0 h-full w-full object-cover object-center saturate-[0.9]" loading="eager" fetchPriority="high" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/10" />
               <span className="material-symbols-outlined absolute right-8 top-8 text-[90px] md:text-[120px] text-white/30">{service.icon}</span>
               <div className="relative z-10">

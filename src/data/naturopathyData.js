@@ -1,6 +1,6 @@
 export const NATUROPATHY_IMAGES = {
-    hero: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAr4KvDIP__6Oo6YdFVOoIH0szNZ-wHmnZkK-_jlBeM91pmMhkhdwWO6fwxcQSnmFzcxY1D-S6_YkHhiwmpdpDLqc-XlkTiD0zmfUvdyXqVEMufOLAsgymLM2FM2_Fal2sn73zwuDitHJF17wbRzRuouLLz_vKuLrRTHH8SQhIG91s7pZ-PlwTcN_EgCCCP47G-_TcQ1hh7zocXwf1Yrp-UzymBdv4iw9H88z-FsDVQ',
-    experience: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBYsI3njEmgtXP0RVnbzbEh6p7jmQAe-93sNqVtgbcMPQ7v-TeP3vU4dENpNIS-IEEcMhFcuxWWUTfZm60tD4R9zXwbkO_EBjai5XZV68YYy-9F1Idjtl7rSI4Otzoq1VRlhBCyUZxBtFD2Oz5wJrEhSQ14jLYi0kVoCOSEM29W8GOGhA3N8EbJvufAAlK9b3gWSaS-4U8tlRvP5a0reows-nV2BhVJqeJRN6mD0TmM',
+    hero: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAr4KvDIP__6Oo6YdFVOoIH0szNZ-wHmnZkK-_jlBeM91pmMhkhdwWO6fwxcQSnmFzcxY1D-S6_YkHhiwmpdpDLqc-XlkTiD0zmfUvdyXqVEMufOLAsgymLM2FM2_Fal2sn73zwuDitHJF17wbRzRuouLLz_vKuLrRTHH8SQhIG91s7pZ-PlwTcN_EgCCCP47G-_TcQ1hh7zocXwf1Yrp-UzymBdv4iw9H88z-FsDVQ=w1600',
+    experience: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBYsI3njEmgtXP0RVnbzbEh6p7jmQAe-93sNqVtgbcMPQ7v-TeP3vU4dENpNIS-IEEcMhFcuxWWUTfZm60tD4R9zXwbkO_EBjai5XZV68YYy-9F1Idjtl7rSI4Otzoq1VRlhBCyUZxBtFD2Oz5wJrEhSQ14jLYi0kVoCOSEM29W8GOGhA3N8EbJvufAAlK9b3gWSaS-4U8tlRvP5a0reows-nV2BhVJqeJRN6mD0TmM=w1600',
 };
 export const NATUROPATHY_BADGES = [
     { icon: 'spa', label: '100% Biogenic' },

@@ -1,11 +1,17 @@
-﻿import { HOME_IMAGES } from './homeData';
-import { NATUROPATHY_IMAGES } from './naturopathyData';
-import { CHIROPRACTIC_IMAGES } from './chiropracticData';
+﻿const premiumImage = (photo) => `https://images.unsplash.com/${photo}?auto=format&fit=crop&w=1920&q=85`;
+
+const SERVICE_IMAGES = {
+  yoga: premiumImage('photo-1575052814086-f385e2e2ad1b'),
+  diet: premiumImage('photo-1649067846117-2d71b76be1e0'),
+  massage: premiumImage('photo-1600334129128-685c5582fd35'),
+  cupping: premiumImage('photo-1598555748505-ccca0d9b9f7b'),
+  physiotherapy: premiumImage('photo-1649751361457-01d3a696c7e6'),
+};
 
 const SERVICE_PAGE_CONTENT = {
   yoga: {
-    heroImage: HOME_IMAGES.heroPavilion,
-    heroAlt: 'Peaceful wellness space for yoga therapy',
+    heroImage: SERVICE_IMAGES.yoga,
+    heroAlt: 'Woman practicing yoga in a calm, light-filled studio',
     schedule: '6:30 AM – 7:30 AM',
     title: 'Yoga Therapy',
     eyebrow: 'Mindful movement & breath',
@@ -22,8 +28,8 @@ const SERVICE_PAGE_CONTENT = {
     steps: ['Discuss your health history, experience, and goals.', 'Build a comfortable sequence with clear modifications.', 'Review your practice and adjust it as your needs change.'],
   },
   diet: {
-    heroImage: HOME_IMAGES.apothecary,
-    heroAlt: 'Natural ingredients for personalized nutrition',
+    heroImage: SERVICE_IMAGES.diet,
+    heroAlt: 'Fresh vegetables and fruit arranged on a dark table for personalized nutrition planning',
     title: 'Diet & Nutrition',
     eyebrow: 'Personalized nutrition guidance',
     headline: 'Make everyday food choices with a plan built around your life.',
@@ -39,8 +45,8 @@ const SERVICE_PAGE_CONTENT = {
     steps: ['Share your goals, health history, and typical routine.', 'Review practical food choices and a personalized plan.', 'Follow up to discuss progress and make adjustments.'],
   },
   massage: {
-    heroImage: NATUROPATHY_IMAGES.experience,
-    heroAlt: 'Restorative wellness therapy setting',
+    heroImage: SERVICE_IMAGES.massage,
+    heroAlt: 'Warm hot-stone massage with white flowers in a tranquil spa setting',
     title: 'Therapeutic Massage',
     eyebrow: 'Hands-on restorative care',
     headline: 'Thoughtful soft-tissue care for relaxation and everyday movement.',
@@ -56,8 +62,8 @@ const SERVICE_PAGE_CONTENT = {
     steps: ['Discuss your needs, preferences, and health history.', 'Agree on a comfortable session plan and pressure level.', 'Share feedback so future sessions can be adjusted.'],
   },
   cupping: {
-    heroImage: NATUROPATHY_IMAGES.hero,
-    heroAlt: 'Holistic care setting for complementary therapies',
+    heroImage: SERVICE_IMAGES.cupping,
+    heroAlt: 'Glass cupping therapy cups placed on a patient’s back',
     title: 'Cupping Therapy',
     eyebrow: 'Traditional complementary therapy',
     headline: 'A considered approach to cupping, guided by your comfort and care history.',
@@ -73,8 +79,8 @@ const SERVICE_PAGE_CONTENT = {
     steps: ['Review your goals, health history, and any precautions.', 'Discuss cup placement, technique, and expected marks.', 'Check in during the session and review aftercare together.'],
   },
   physiotherapy: {
-    heroImage: CHIROPRACTIC_IMAGES.doctor,
-    heroAlt: 'Practitioner supporting a movement and rehabilitation plan',
+    heroImage: SERVICE_IMAGES.physiotherapy,
+    heroAlt: 'Physiotherapist assessing a patient’s leg movement during rehabilitation',
     title: 'Physiotherapy',
     eyebrow: 'Movement & rehabilitation',
     headline: 'Work toward stronger, more confident everyday movement.',
