@@ -1,5 +1,6 @@
 ﻿import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { AppointmentForm } from '../components/common/AppointmentForm';
 import { PageLayout } from '../components/layout/PageLayout';
 import { BRAND_ASSETS } from '../data/navigation';
 
@@ -21,6 +22,8 @@ export function ContactPage() {
           <p className="font-body-md text-body-md text-on-surface-variant font-light leading-relaxed mt-space-md">Reach out to our care team with a question or to arrange an appointment. We’ll help you find the right service and schedule.</p>
         </div>
       </section>
+
+      <AppointmentForm />
 
       <section className="px-margin md:px-margin-tablet lg:px-margin-desktop pb-space-lg max-w-6xl w-full mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-space-sm md:gap-space-md">
